@@ -128,9 +128,9 @@ Fora do código, sou apaixonado por esportes (futebol e natação), planejar via
 </div>
                
 ##
+
 <div align="center">
   <a href="https://github.com/rodriguestg">
-  [![GitHub Streak](https://streak-stats.demolab.com/?user=rodriguestg)](https://git.io/streak-stats)
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodriguestg&layout=compact&langs_count=7&theme=algolia"/>
 </div>
 
@@ -188,3 +188,6 @@ Fora do código, sou apaixonado por esportes (futebol e natação), planejar via
   - [Commerce - MongoDB](https://github.com/rodriguestg/gabriel-rodrigues-mongodb-commerce)
   - [Car Shop](https://github.com/rodriguestg/gab-rodrigues-car-shop)
   - [App de Delivery](https://github.com/rodriguestg/gabriel-rodrigues-g5-app-delivery)
+
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=rodriguestg&theme=dark)](https://git.io/streak-stats)
