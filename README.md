@@ -130,7 +130,7 @@ Fora do código, sou apaixonado por esportes (futebol e natação), planejar via
 ##
 <div align="center">
   <a href="https://github.com/rodriguestg">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=rodriguestg&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  [![GitHub Streak](https://streak-stats.demolab.com/?user=rodriguestg)](https://git.io/streak-stats)
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodriguestg&layout=compact&langs_count=7&theme=algolia"/>
 </div>
 
